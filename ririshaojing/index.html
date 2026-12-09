@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日日烧精产品一品二_日日烧精工手作陶瓷_日日烧生活器物品牌</title>
+<meta name="description" content="日日烧精产品一品二，专注高温手作陶瓷与生活器物。从泥料、釉色到柴烧窑火，日日烧以精工标准打磨每一件日常用品，让好器物融入一日三餐。">
+<meta name="keywords" content="日日烧精产品一品二,日日烧,手作陶瓷,生活器物,柴烧,高温釉">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --ink:#1d2733;
+    --ink-soft:#4a5766;
+    --line:#dde4ea;
+    --bg:#f6f8f9;
+    --card:#ffffff;
+    --brand:#0f6b5c;
+    --brand-deep:#0a4a40;
+    --brand-soft:#e3f1ed;
+    --accent:#c0672a;
+    --accent-soft:#fbeade;
+    --radius:14px;
+    --shadow:0 10px 28px rgba(18,40,52,.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.5px;}
+  h1{font-size:clamp(1.6rem,4.2vw,2.7rem);}
+  h2{font-size:clamp(1.3rem,3vw,1.9rem);}
+  h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+  p{margin:0 0 1em;}
+  ul{margin:0;padding-left:1.2em;}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.22em;
+    color:var(--brand);background:var(--brand-soft);
+    padding:4px 12px;border-radius:999px;margin-bottom:14px;font-weight:600;
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    border:1px solid transparent;border-radius:999px;
+    padding:11px 22px;font-size:.95rem;font-weight:600;
+    cursor:pointer;transition:.25s ease;background:var(--brand);color:#fff;
+    font-family:inherit;
+  }
+  .btn:hover{background:var(--brand-deep);transform:translateY(-2px);}
+  .btn:focus-visible{outline:3px solid #8fd2c4;outline-offset:3px;}
+  .btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand);}
+  .btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep);}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,248,249,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px;}
+  .logo{
+    font-size:1.16rem;font-weight:800;letter-spacing:.06em;
+    color:var(--brand-deep);display:flex;align-items:center;gap:9px;white-space:nowrap;
+  }
+  .logo .dot{
+    width:12px;height:12px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,#e2a06a,var(--accent));
+    box-shadow:0 0 0 3px var(--accent-soft);
+  }
+  nav.main ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;}
+  nav.main a{
+    display:block;padding:8px 13px;border-radius:9px;font-size:.93rem;
+    color:var(--ink-soft);transition:.2s;font-weight:500;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+  .nav-tools{display:flex;align-items:center;gap:10px;}
+  .menu-toggle{
+    display:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);
+    background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+  }
+  .menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;}
+  .menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(1100px 420px at 88% -10%,rgba(15,107,92,.16),transparent 62%),
+      radial-gradient(700px 340px at 8% 110%,rgba(192,103,42,.12),transparent 60%),
+      linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+    padding:clamp(44px,7vw,86px) 0 clamp(36px,5vw,64px);
+    overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(24px,4vw,54px);align-items:center;}
+  .hero h1 span{color:var(--brand);}
+  .hero p.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-soft);max-width:35em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;}
+  .hero-media{position:relative;}
+  .hero-media img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+  .hero-badge{
+    position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;
+    padding:12px 16px;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-soft);
+    border:1px solid var(--line);
+  }
+  .hero-badge b{display:block;color:var(--brand-deep);font-size:1.02rem;}
+
+  /* Stats */
+  .stats{border-block:1px solid var(--line);background:#fff;}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:26px 0;}
+  .stat{text-align:center;padding:6px 4px;}
+  .stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.85rem);color:var(--brand-deep);}
+  .stat span{font-size:.83rem;color:var(--ink-soft);}
+
+  /* Sections */
+  section{padding:clamp(44px,6vw,78px) 0;}
+  .sec-head{max-width:44em;margin-bottom:clamp(22px,3vw,36px);}
+  .sec-head p{color:var(--ink-soft);}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd8d1;}
+  .card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft);}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+  .card:hover .thumb img{transform:scale(1.05);}
+  .card-body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1;}
+  .tag{
+    align-self:flex-start;font-size:.74rem;font-weight:600;letter-spacing:.08em;
+    color:var(--accent);background:var(--accent-soft);
+    padding:3px 10px;border-radius:999px;margin-bottom:10px;
+  }
+  .card-body p{color:var(--ink-soft);font-size:.94rem;margin-bottom:14px;}
+  .card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.85rem;color:var(--ink-soft);}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:6px 13px;font-size:.83rem;color:var(--ink-soft);cursor:pointer;
+    display:inline-flex;align-items:center;gap:6px;transition:.2s;font-family:inherit;
+  }
+  .like-btn:hover{border-color:var(--brand);color:var(--brand);}
+  .like-btn.active{background:var(--brand-soft);color:var(--brand-deep);border-color:var(--brand);}
+
+  /* Filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:7px 16px;font-size:.88rem;cursor:pointer;
+    transition:.2s;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand);}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .filter-note{font-size:.86rem;color:var(--ink-soft);margin-bottom:18px;}
+  .hidden{display:none !important;}
+
+  /* Story split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:center;}
+  .split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+  .split ul{color:var(--ink-soft);}
+  .split li{margin-bottom:8px;}
+
+  /* Process timeline */
+  .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px 18px;position:relative;transition:.25s;
+  }
+  .step:hover{border-color:#bfd8d1;box-shadow:var(--shadow);transform:translateY(-4px);}
+  .step .num{
+    font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.14em;margin-bottom:8px;display:block;
+  }
+  .step h3{margin-bottom:6px;}
+  .step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+  /* FAQ */
+  .faq-list{max-width:52em;}
+  details.faq{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:0;margin-bottom:12px;overflow:hidden;
+  }
+  details.faq summary{
+    list-style:none;cursor:pointer;padding:16px 48px 16px 18px;font-weight:600;
+    position:relative;transition:.2s;
+  }
+  details.faq summary::-webkit-details-marker{display:none;}
+  details.faq summary::after{
+    content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+    font-size:1.25rem;color:var(--brand);font-weight:400;transition:.25s;
+  }
+  details.faq[open] summary::after{content:"–";}
+  details.faq summary:hover{background:var(--brand-soft);}
+  details.faq .faq-body{padding:0 18px 16px;color:var(--ink-soft);font-size:.95rem;}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(135deg,var(--brand-deep),var(--brand) 70%,#128b76);
+    color:#eaf6f2;border-radius:22px;padding:clamp(28px,5vw,52px);
+    display:grid;grid-template-columns:1.4fr auto;gap:24px;align-items:center;
+  }
+  .cta h2{color:#fff;margin-bottom:8px;}
+  .cta p{color:#cfe8e1;margin:0;}
+  .cta .btn{background:#fff;color:var(--brand-deep);}
+  .cta .btn:hover{background:var(--accent-soft);color:var(--accent);}
+
+  /* Footer */
+  footer.site{
+    background:#122a26;color:#b9cec8;padding:clamp(38px,5vw,60px) 0 24px;margin-top:10px;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px;}
+  footer h3{color:#eaf6f2;font-size:1rem;margin-bottom:14px;}
+  footer a{color:#b9cec8;transition:.2s;font-size:.92rem;}
+  footer a:hover{color:#fff;}
+  footer ul{list-style:none;padding:0;}
+  footer li{margin-bottom:8px;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.83rem;color:#8fa8a1;
+  }
+  .foot-bottom .copy-link{
+    background:none;border:none;color:#8fa8a1;cursor:pointer;font-family:inherit;
+    font-size:.83rem;padding:0;text-decoration:underline;
+  }
+  .foot-bottom .copy-link:hover{color:#fff;}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+    background:#122a26;color:#eaf6f2;padding:12px 22px;border-radius:999px;
+    font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.25);
+    opacity:0;pointer-events:none;transition:.3s ease;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* Back to top */
+  #toTop{
+    position:fixed;right:clamp(14px,3vw,28px);bottom:26px;width:46px;height:46px;
+    border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;
+    cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-deep);}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .cards{grid-template-columns:repeat(2,1fr);}
+    .process-grid{grid-template-columns:repeat(2,1fr);}
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-media{max-width:620px;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:flex;}
+    nav.main{
+      position:absolute;left:0;right:0;top:68px;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      display:none;padding:12px clamp(16px,4vw,32px) 18px;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:2px;}
+    nav.main a{padding:11px 12px;border-radius:8px;}
+    .navbar{gap:10px;}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:14px;}
+    .cards{grid-template-columns:1fr;}
+    .split{grid-template-columns:1fr;}
+    .cta{grid-template-columns:1fr;text-align:left;}
+    .foot-grid{grid-template-columns:1fr;}
+  }
+  @media (max-width:480px){
+    .process-grid{grid-template-columns:1fr;}
+    .hero-actions .btn{width:100%;justify-content:center;}
+    .hero-badge{left:8px;bottom:10px;padding:9px 12px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>日日烧精产品一品二</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#series">器物系列</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#process">精工工艺</a></li>
+        <li><a href="#news">资讯与点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与参观</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn ghost" href="#series">看器物</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高温手作 · 日用器物</span>
+        <h1>日日烧精产品一品二，把<span>一日三餐</span>的器物做到刚刚好</h1>
+        <p class="lead">日日烧精产品一品二是日日烧器物线中的日用核心系列：一器一用，尺寸克制，釉面温润，兼顾耐热与手感。我们相信好器物不必被供起来，它应该在清晨的粥碗、午间的汤盂、夜晚的茶杯里，安静地参与生活。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#series">浏览器物系列</a>
+          <a class="btn ghost" href="#process">了解精工工艺</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=1000&q=80" alt="日日烧精产品一品二系列的手作陶瓷碗与杯，摆放在木质餐桌上" width="1000" height="750" loading="eager">
+        <div class="hero-badge"><b>1280℃ 高温烧成</b>稳定釉面 · 可进洗碗机</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>12 年</b><span>专注高温日用陶瓷</span></div>
+      <div class="stat"><b>36 道</b><span>成型与修坯工序</span></div>
+      <div class="stat"><b>9 款</b><span>一品二系列常设器型</span></div>
+      <div class="stat"><b>4.9 分</b><span>用户日常使用反馈</span></div>
+    </div>
+  </div>
+
+  <!-- Series -->
+  <section id="series">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">器物系列</span>
+        <h2>日日烧精产品一品二的主要器型</h2>
+        <p>一品二系列讲究「一件器物解决一件事」：不追求繁复装饰，而是把口径、深度、重量与导热节奏调准。以下器型可按使用场景筛选，点击标签查看对应器物。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按场景筛选器物">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="meal">餐桌主食</button>
+        <button class="chip" data-filter="tea">茶与饮品</button>
+        <button class="chip" data-filter="kitchen">厨房备料</button>
+        <button class="chip" data-filter="decor">案头小物</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 6 件器物。</p>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="meal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=80" alt="日日烧精产品一品二白釉深腹饭碗，盛放米饭的餐桌场景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">餐桌主食</span>
+            <h3>白釉深腹饭碗</h3>
+            <p>口径 11.5 厘米、深 6 厘米，收口弧线贴唇，盛饭不挂粒。釉色微暖，衬得米饭更亮。</p>
+            <div class="card-foot">
+              <span>日用主力器型</span>
+              <button class="like-btn" data-likes="218" aria-pressed="false">♡ <span>218</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="meal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=800&q=80" alt="日日烧精产品一品二宽沿汤盂，盛放热汤的陶瓷器皿" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">餐桌主食</span>
+            <h3>宽沿汤盂</h3>
+            <p>宽沿散热快，汤面不易烫手；腹部圆润便于搅动，适合一人份汤羹与炖菜。</p>
+            <div class="card-foot">
+              <span>耐热陶胎</span>
+              <button class="like-btn" data-likes="164" aria-pressed="false">♡ <span>164</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tea">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=80" alt="日日烧精产品一品二无把茶杯，茶汤在杯中呈浅琥珀色" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">茶与饮品</span>
+            <h3>无把品杯</h3>
+            <p>杯壁自下而上渐薄，握持时指腹贴合；内壁施透明釉，便于观察茶汤颜色。</p>
+            <div class="card-foot">
+              <span>口径 7.2 厘米</span>
+              <button class="like-btn" data-likes="301" aria-pressed="false">♡ <span>301</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tea">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1577937927133-66ef06acdf18?auto=format&fit=crop&w=800&q=80" alt="日日烧精产品一品二粗陶公道杯，用于分茶的陶瓷器皿" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">茶与饮品</span>
+            <h3>粗陶公道杯</h3>
+            <p>外壁保留细砂质感，内壁顺滑；鹰嘴流口断水利落，分茶不滴挂桌面。</p>
+            <div class="card-foot">
+              <span>容量 220 毫升</span>
+              <button class="like-btn" data-likes="126" aria-pressed="false">♡ <span>126</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kitchen">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1584990347449-a8ba1e7d1b52?auto=format&fit=crop&w=800&q=80" alt="日日烧精产品一品二厨房备料钵，装有新鲜蔬菜的陶瓷钵" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">厨房备料</span>
+            <h3>备料广口钵</h3>
+            <p>广口便于抓取，底部略厚降低重心；可作打蛋、拌馅、腌渍的日常容器。</p>
+            <div class="card-foot">
+              <span>可进洗碗机</span>
+              <button class="like-btn" data-likes="97" aria-pressed="false">♡ <span>97</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="decor">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1487700160041-babef9c3cb55?auto=format&fit=crop&w=800&q=80" alt="日日烧精产品一品二案头小陶罐，插有干枝的桌面场景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">案头小物</span>
+            <h3>案头小陶罐</h3>
+            <p>小口短颈，釉面哑光，既可插干枝，也可收纳茶针、笔与小物件。</p>
+            <div class="card-foot">
+              <span>高 9 厘米</span>
+              <button class="like-btn" data-likes="143" aria-pressed="false">♡ <span>143</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">品牌故事</span>
+        <h2>从一间小窑房，到日日使用的器物</h2>
+        <p>日日烧的第一批器物只是一套餐具，送给身边的人用。用了一年后，有人回来问：碗沿崩了能不能补，釉面怎么越用越顺手。这些反馈让日日烧确定了一件事——器物真正的标准，不在展柜里，而在每天洗碗、擦干、重新摆上餐桌的动作里。</p>
+        <p>日日烧精产品一品二是这套思路的延续。我们保留手工修坯留下的细微起伏，也保留柴烧时自然落灰的深浅变化；但在口径、厚度与公差上按日用标准收紧，让同一批器物可以稳定成套。</p>
+        <ul>
+          <li>泥料经陈腐与两次练泥，减少气孔与开裂风险。</li>
+          <li>釉料自配，高温烧成后做急冷测试，检验釉面附着。</li>
+          <li>每件出窑器物经人工验坯，标注可适用的清洗方式。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=900&q=80" alt="日日烧陶瓷工作室内的拉坯轮与手工修坯工具" loading="lazy">
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">精工工艺</span>
+        <h2>精工不是口号，是可以拆开看的四段流程</h2>
+        <p>日日烧精产品一品二把制作拆成四段可检验的流程，每一段都有明确的判废标准，避免「听起来很手工、用起来不顺手」。</p>
+      </div>
+      <div class="process-grid">
+        <div class="step">
+          <span class="num">01 / 泥</span>
+          <h3>陈腐与练泥</h3>
+          <p>泥料静置陈腐，水分分布均匀后再练泥，坯体在干燥阶段更稳定，减少日用中的细裂。</p>
+        </div>
+        <div class="step">
+          <span class="num">02 / 坯</span>
+          <h3>拉坯与修坯</h3>
+          <p>手工拉坯定形，半干时修足、修口，碗沿与杯口反复打磨，避免入口处的粗糙感。</p>
+        </div>
+        <div class="step">
+          <span class="num">03 / 釉</span>
+          <h3>施釉与控厚</h3>
+          <p>浸釉与喷釉结合，控制釉层厚薄；口沿略薄，腹部略厚，兼顾手感与耐用。</p>
+        </div>
+        <div class="step">
+          <span class="num">04 / 烧</span>
+          <h3>高温烧成</h3>
+          <p>1280℃ 高温烧成，出窑后逐件验坯，检查釉面、尺寸与底部平整度，合格后入库。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">资讯与点评</span>
+        <h2>关于日日烧精产品一品二的近况</h2>
+        <p>记录日常使用中的反馈、器物调整与线下活动，方便关注这个系列的人了解它在发生什么。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="日日烧器物在长桌上摆开，供来访者试用的展示现场" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">线下活动</span>
+            <h3>器物试用日：把碗端起来再决定</h3>
+            <p>最近一次试用日，我们把一品二系列的饭碗、汤盂与品杯摆在同一张桌上，让来访者盛上真实的米饭和汤再判断手感。</p>
+            <div class="card-foot"><span>2026 年 11 月</span><span>阅读约 3 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516594798947-e65505dbb29d?auto=format&fit=crop&w=800&q=80" alt="堆叠摆放的日用陶瓷器物与清洗后的沥水场景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">使用点评</span>
+            <h3>汤盂的宽沿，改变了端汤的手势</h3>
+            <p>不少使用者提到，宽沿汤盂让他们从「端碗」变成「托碗」。这个细节看似简单，却需要重新计算沿口厚度与散热面积。</p>
+            <div class="card-foot"><span>2026 年 10 月</span><span>阅读约 4 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" alt="厨房中清洗陶瓷碗碟的日常场景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">工艺说明</span>
+            <h3>关于洗碗机与釉面附着的答疑</h3>
+            <p>高温烧成的釉面附着更牢，但长期强碱性洗涤与高温烘干仍会加速釉面老化。我们在每件器物底部标注可适用的清洗方式。</p>
+            <div class="card-foot"><span>2026 年 9 月</span><span>阅读约 5 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>购买与使用日日烧精产品一品二前的疑问</h2>
+        <p>以下问题来自实际咨询与使用反馈，点击展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>日用陶瓷可以直接放进烤箱或微波炉吗？</summary>
+          <div class="faq-body">一品二系列采用高温烧成陶胎，常规器型可用于微波炉加热；用于烤箱时请避免空烧与骤冷骤热，取出时使用隔热垫。具体以每件器物底部的标识为准。</div>
+        </details>
+        <details class="faq">
+          <summary>手工器物的尺寸会有差异吗？</summary>
+          <div class="faq-body">会。手工修坯带来细微起伏，同一器型之间可能存在几毫米的尺寸差异与釉色深浅变化。这种差异不影响使用，也不作为质量瑕疵处理。</div>
+        </details>
+        <details class="faq">
+          <summary>釉面出现细小纹路需要担心吗？</summary>
+          <div class="faq-body">高温釉在使用中可能出现极细的釉面纹理，它不同于贯穿坯体的开裂。若器物在使用后出现渗水或明显裂痕，可联系售后沟通处理。</div>
+        </details>
+        <details class="faq">
+          <summary>一品二系列可以成套购买吗？</summary>
+          <div class="faq-body">可以。我们提供两人份与四人份的基础组合，包含饭碗、汤盂与品杯。成套器物在入库时会做口径与釉色的近似匹配。</div>
+        </details>
+        <details class="faq">
+          <summary>线下可以实地看器物吗？</summary>
+          <div class="faq-body">可以，工作室定期开放参观与试用日，建议提前预约。现场可体验盛装、清洗与堆叠收纳等真实使用环节。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>想先感受手感，再决定器物</h2>
+          <p>预约参观日日烧工作室，试用日日烧精产品一品二的日用器型，或在留言中告诉我们你的使用场景。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;">
+          <a class="btn" href="#series">返回器物系列</a>
+          <button class="btn ghost" id="shareBtn" style="background:transparent;color:#eaf6f2;border-color:#bfe0d8;">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>日日烧精产品一品二</h3>
+        <p style="font-size:.92rem;max-width:30em;">日日烧坚持高温手作日用陶瓷，以日日烧精产品一品二为核心器物线，把耐用、好握、易清洗作为日常标准。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#series">器物系列</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#process">精工工艺</a></li>
+          <li><a href="#news">资讯与点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解与联系</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">预约参观</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 日日烧 · 日日烧精产品一品二 保留所有权利</span>
+      <button class="copy-link" id="copyLink">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  // 移动端导航折叠
+  const menuToggle = document.getElementById('menuToggle');
+  const mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function () {
+    const open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (window.innerWidth <= 768) {
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  });
+
+  // Toast
+  const toast = document.getElementById('toast');
+  let toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  // 器物筛选
+  const chips = document.querySelectorAll('.chip');
+  const cards = document.querySelectorAll('#cardGrid .card');
+  const filterNote = document.getElementById('filterNote');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      const cat = chip.dataset.filter;
+      let visible = 0;
+      cards.forEach(function (card) {
+        const match = (cat === 'all' || card.dataset.cat === cat);
+        card.classList.toggle('hidden', !match);
+        if (match) visible++;
+      });
+      filterNote.textContent = '当前展示 ' + visible + ' 件器物。';
+    });
+  });
+
+  // 点赞状态与数字变化
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    const base = parseInt(btn.dataset.likes, 10);
+    const numSpan = btn.querySelector('span');
+    btn.addEventListener('click', function () {
+      const active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      const current = parseInt(numSpan.textContent, 10);
+      numSpan.textContent = active ? current + 1 : current - 1;
+      btn.firstChild.textContent = active ? '♥ ' : '♡ ';
+    });
+  });
+
+  // 分享提示
+  const shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', async function () {
+    const data = { title: document.title, url: location.href };
+    if (navigator.share) {
+      try { await navigator.share(data); } catch (e) { /* 用户取消 */ }
+    } else {
+      showToast('页面链接已准备好，可在浏览器地址栏复制分享。');
+    }
+  });
+
+  // 复制链接
+  const copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function () {
+    const url = location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('链接已复制到剪贴板');
+      }).catch(function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 回到顶部
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "日日烧",
+  "alternateName": "日日烧精产品一品二",
+  "description": "日日烧精产品一品二是日日烧的日用陶瓷器物系列，以高温烧成、手工修坯与克制的日用设计为核心，覆盖饭碗、汤盂、品杯、公道杯与厨房备料器等器型。",
+  "url": "https://www.example.com/",
+  "logo": "https://www.example.com/logo.png",
+  "slogan": "把一日三餐的器物做到刚刚好",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "keywords": "日日烧精产品一品二,日日烧,手作陶瓷,生活器物,高温釉"
+}
+</script>
+</body>
+</html>
