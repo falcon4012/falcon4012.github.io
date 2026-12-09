@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美mv果冻_天美mv果冻音乐视觉品牌_天美mv果冻创意影像平台</title>
+<meta name="description" content="天美mv果冻是聚焦音乐视觉与创意影像的品牌平台，提供作品欣赏、幕后解析、创作者访谈与影像资讯，用果冻般通透的影像语言讲述每一个音乐故事。">
+<meta name="keywords" content="天美mv果冻,天美mv果冻音乐视觉,天美mv果冻创意影像">
+<meta property="og:title" content="天美mv果冻_天美mv果冻音乐视觉品牌_天美mv果冻创意影像平台">
+<meta property="og:description" content="天美mv果冻专注音乐视觉与创意影像，分享作品、幕后解析与行业资讯。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6df6;
+  --brand-deep:#1b3fa8;
+  --brand-soft:#e8effe;
+  --accent:#ff7a59;
+  --accent-soft:#ffece6;
+  --ink:#15202b;
+  --ink-2:#44546a;
+  --muted:#6b7a90;
+  --line:#dfe6f1;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(24,52,110,.08);
+  --shadow-hover:0 18px 44px rgba(24,52,110,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5em;
+  padding:.72em 1.5em;border-radius:999px;border:1.5px solid transparent;
+  font-weight:600;font-size:.95rem;cursor:pointer;transition:.25s ease;
+  font-family:inherit;background:var(--brand);color:#fff;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 10px 22px rgba(47,109,246,.28);outline:none}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.btn.small{padding:.5em 1.1em;font-size:.86rem}
+:focus-visible{outline:3px solid rgba(47,109,246,.45);outline-offset:2px}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:18px;
+  min-height:68px;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5em;white-space:nowrap;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 4px 12px rgba(47,109,246,.35);
+  display:inline-block;
+}
+.nav-links{display:flex;gap:6px;margin-left:auto;align-items:center}
+.nav-links a{
+  padding:.45em .8em;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  font-weight:500;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:none;
+  width:44px;height:44px;border-radius:12px;cursor:pointer;color:var(--brand-deep);
+  font-size:1.3rem;align-items:center;justify-content:center;
+}
+.mobile-menu{display:none;border-top:1px solid var(--line);padding:10px 0 16px}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:.7em .4em;border-radius:10px;color:var(--ink-2);font-weight:500}
+.mobile-menu a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+
+@media (max-width:860px){
+  .nav-links{display:none}
+  .nav-toggle{display:flex}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 85% -10%,rgba(47,109,246,.22),transparent 60%),
+    radial-gradient(760px 380px at 5% 0%,rgba(255,122,89,.18),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:clamp(44px,7vw,88px) 0 clamp(38px,6vw,70px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,54px);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5em;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  font-size:.8rem;font-weight:600;padding:.4em .95em;border-radius:999px;
+  box-shadow:var(--shadow);margin-bottom:18px;
+}
+.eyebrow .pulse{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(255,122,89,.18)}
+h1{font-size:clamp(1.9rem,4.4vw,3.1rem);font-weight:800;letter-spacing:-.5px}
+h1 .hl{
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);margin-top:18px;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.stats{display:flex;flex-wrap:wrap;gap:clamp(18px,4vw,44px);margin-top:38px}
+.stats .num{font-size:clamp(1.5rem,3vw,2rem);font-weight:800;color:var(--brand-deep)}
+.stats .lab{font-size:.85rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow-hover);aspect-ratio:4/5;object-fit:cover;
+}
+.float-card{
+  position:absolute;left:-8px;bottom:18px;background:#fff;border-radius:16px;
+  padding:12px 16px;box-shadow:var(--shadow-hover);font-size:.84rem;color:var(--ink-2);
+  display:flex;align-items:center;gap:10px;max-width:240px;
+}
+.float-card strong{color:var(--brand-deep)}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{max-width:420px;margin:0 auto}
+  .float-card{left:auto;right:8px}
+}
+
+/* ---------- Section base ---------- */
+section{padding:clamp(48px,7vw,84px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(26px,4vw,44px)}
+.sec-tag{
+  font-size:.8rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--brand);margin-bottom:10px;display:block;
+}
+h2{font-size:clamp(1.45rem,3vw,2.15rem);font-weight:800;letter-spacing:-.3px}
+.sec-head p{color:var(--ink-2);margin-top:12px}
+.bg-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- Cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.6vw,26px)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.6vw,26px)}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.28s ease;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#cddbf6}
+.card .thumb{overflow:hidden;aspect-ratio:16/10;background:var(--brand-soft)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:10px;font-weight:700}
+.card-body p{font-size:.93rem;color:var(--ink-2);margin-bottom:16px;flex:1}
+.meta-row{display:flex;align-items:center;gap:10px;font-size:.82rem;color:var(--muted);margin-bottom:10px}
+.tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.76rem;font-weight:600;padding:.2em .7em;border-radius:999px;
+}
+.tag.warm{background:var(--accent-soft);color:#b8431f}
+
+/* ---------- Feature list ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2.4vw,24px)}
+@media (max-width:960px){.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.feature-grid{grid-template-columns:1fr}}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px;transition:.28s ease;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#cddbf6}
+.feature .ico{
+  width:48px;height:48px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-soft),#f4f8ff);
+  color:var(--brand-deep);font-size:1.3rem;margin-bottom:16px;font-weight:800;
+}
+.feature h3{font-size:1.02rem;margin-bottom:8px}
+.feature p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- Filter bar ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px;
+}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45em 1.05em;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,109,246,.25)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:8px;
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;
+  padding:.35em .5em .35em 1em;min-width:220px;transition:.2s;
+}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,109,246,.12)}
+.search-box input{
+  border:none;outline:none;background:transparent;font-family:inherit;
+  font-size:.9rem;color:var(--ink);width:100%;padding:.3em 0;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.4em .9em;font-size:.82rem;font-weight:600;cursor:pointer;font-family:inherit;
+}
+@media (max-width:620px){.search-box{margin-left:0;width:100%}}
+.empty-hint{
+  display:none;text-align:center;color:var(--muted);padding:30px 0;font-size:.95rem;
+}
+.empty-hint.show{display:block}
+
+/* ---------- Timeline / story ---------- */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,46px);align-items:center}
+@media (max-width:860px){.story-grid{grid-template-columns:1fr}}
+.story-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.story-img img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.timeline{border-left:2px solid var(--line);padding-left:24px;margin-top:8px}
+.timeline li{position:relative;padding-bottom:22px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(47,109,246,.12);
+}
+.timeline strong{display:block;color:var(--brand-deep);font-size:.95rem;margin-bottom:4px}
+.timeline span{font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- Quote / insight ---------- */
+.quote-band{
+  background:linear-gradient(135deg,var(--brand-deep),#2749c9 60%,#3a66f0);
+  border-radius:24px;color:#fff;padding:clamp(30px,5vw,50px);
+  display:grid;grid-template-columns:1fr auto;gap:26px;align-items:center;
+}
+.quote-band blockquote{margin:0;font-size:clamp(1.05rem,2vw,1.35rem);font-weight:600;line-height:1.65}
+.quote-band cite{display:block;margin-top:14px;font-style:normal;font-size:.88rem;opacity:.8}
+@media (max-width:720px){.quote-band{grid-template-columns:1fr}}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  margin-bottom:12px;overflow:hidden;transition:.2s;
+}
+.faq-item:hover{border-color:#cddbf6}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;font-family:inherit;
+}
+.faq-q .ind{color:var(--brand);font-size:1.25rem;transition:transform .25s;flex-shrink:0}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 22px}
+.faq-a p{color:var(--ink-2);font-size:.93rem;margin:0 0 18px}
+.faq-item.open .faq-a{max-height:320px}
+
+/* ---------- CTA / footer ---------- */
+.cta-band{
+  text-align:center;background:#fff;border:1px solid var(--line);border-radius:24px;
+  padding:clamp(32px,5vw,54px);box-shadow:var(--shadow);
+}
+.cta-band h2{margin-bottom:12px}
+.cta-band p{color:var(--ink-2);max-width:36em;margin:0 auto 24px}
+.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+footer.site{
+  background:#0f1b34;color:#c3cfe6;padding:clamp(40px,6vw,62px) 0 28px;margin-top:60px;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,4vw,40px)}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site .logo{color:#fff;margin-bottom:14px}
+footer.site p{font-size:.9rem;color:#96a6c4;line-height:1.8}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:14px;letter-spacing:.4px}
+footer.site a{color:#96a6c4;font-size:.9rem;display:inline-block;padding:.25em 0;transition:.2s}
+footer.site a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:36px;padding-top:22px;
+  font-size:.82rem;color:#7d8dab;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
+}
+
+/* ---------- Back to top & toast ---------- */
+#toTop{
+  position:fixed;right:20px;bottom:22px;z-index:70;width:48px;height:48px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,109,246,.4);opacity:0;pointer-events:none;transition:.3s;
+  display:grid;place-items:center;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:90;
+  background:#0f1b34;color:#fff;padding:.7em 1.4em;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:.3s;white-space:nowrap;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Comment / interaction ---------- */
+.act-row{display:flex;gap:10px;align-items:center;margin-top:auto;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;background:#f2f5fb;border:1px solid transparent;
+  color:var(--ink-2);border-radius:999px;padding:.42em .9em;font-size:.82rem;font-weight:600;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.icon-btn.liked{background:var(--accent-soft);color:#c8461f;border-color:#ffd0c2}
+.icon-btn.saved{background:#e7f7ef;color:#12724a;border-color:#bfe8d2}
+.comment-panel{
+  margin-top:14px;border-top:1px dashed var(--line);padding-top:14px;display:none;
+}
+.comment-panel.open{display:block}
+.comment-panel p{font-size:.86rem;color:var(--ink-2);margin:0 0 8px}
+.comment-panel .row{display:flex;gap:8px}
+.comment-panel input{
+  flex:1;border:1.5px solid var(--line);border-radius:10px;padding:.5em .8em;
+  font-family:inherit;font-size:.86rem;outline:none;
+}
+.comment-panel input:focus{border-color:var(--brand)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="天美mv果冻 首页"><span class="dot"></span>天美mv果冻</a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#works">作品</a>
+      <a href="#concept">理念</a>
+      <a href="#craft">工艺</a>
+      <a href="#stories">创作者</a>
+      <a href="#faq">问答</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+  </div>
+  <div class="wrap mobile-menu" id="mobileMenu">
+    <a href="#works">作品</a>
+    <a href="#concept">理念</a>
+    <a href="#craft">工艺</a>
+    <a href="#stories">创作者</a>
+    <a href="#faq">问答</a>
+    <a href="#contact">联系</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="pulse"></span>音乐视觉 · 创意影像 · 2026</span>
+        <h1 id="heroTitle">天美mv果冻：让每一段旋律，都拥有<span class="hl">通透的影像</span></h1>
+        <p class="lead">天美mv果冻是一个专注于音乐视觉与创意影像的品牌平台。我们相信，好的音乐需要一个能被看见的形状——它应该像果冻一样清澈、有弹性、有温度，能在几秒钟里让人记住一段旋律的情绪。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn">浏览精选作品</a>
+          <a href="#concept" class="btn ghost">了解品牌理念</a>
+        </div>
+        <div class="stats">
+          <div><div class="num">180+</div><div class="lab">已发布影像作品</div></div>
+          <div><div class="num">46</div><div class="lab">合作音乐人</div></div>
+          <div><div class="num">9</div><div class="lab">视觉风格体系</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=80" alt="录音棚内音乐人专注演唱，天美mv果冻音乐视觉拍摄现场" loading="eager" width="900" height="1125">
+        <div class="float-card"><span>🎬</span><div><strong>果冻质感调色</strong><br>2026 全新影像语言</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" class="bg-alt" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Selected Works</span>
+        <h2 id="worksTitle">天美mv果冻精选作品</h2>
+        <p>从抒情慢歌到电子律动，天美mv果冻用不同的镜头语言回应不同的音乐情绪。以下作品涵盖叙事、抽象、舞台与纪实四类方向，可按标签筛选。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="narrative">叙事</button>
+        <button class="chip" data-filter="abstract">抽象</button>
+        <button class="chip" data-filter="stage">舞台</button>
+        <button class="chip" data-filter="doc">纪实</button>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索作品关键词…" aria-label="搜索作品">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="workGrid">
+        <article class="card" data-cat="narrative" data-title="潮汐来信 叙事 慢歌">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=80" alt="天美mv果冻《潮汐来信》海边叙事影像场景" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="meta-row"><span class="tag">叙事</span><span>2026 · 04</span></div>
+            <h3>《潮汐来信》</h3>
+            <p>以一封没有寄出的信为线索，把慢歌的留白交给海面与晨雾。天美mv果冻用大量自然光与低饱和蓝调，讲述一段克制的告别。</p>
+            <div class="act-row">
+              <button class="icon-btn like" aria-pressed="false">👍 <span class="cnt">328</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn cmt">💬 评论</button>
+            </div>
+            <div class="comment-panel">
+              <p>说说你在这支影像里看到的情绪：</p>
+              <div class="row"><input type="text" placeholder="写下你的感受…" aria-label="评论内容"><button class="btn small send">发送</button></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="abstract" data-title="折射 抽象 电子">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1557672172-298e090bd0f1?auto=format&fit=crop&w=800&q=80" alt="天美mv果冻《折射》抽象电子影像中的彩色光斑" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="meta-row"><span class="tag warm">抽象</span><span>2026 · 03</span></div>
+            <h3>《折射》</h3>
+            <p>电子节拍与棱镜光影同步呼吸。天美mv果冻把果冻般的透光质感做成视觉母题，让色彩在镜头里缓慢流动、互相穿透。</p>
+            <div class="act-row">
+              <button class="icon-btn like" aria-pressed="false">👍 <span class="cnt">512</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn cmt">💬 评论</button>
+            </div>
+            <div class="comment-panel">
+              <p>你最喜欢哪一段色彩变化？</p>
+              <div class="row"><input type="text" placeholder="写下你的感受…" aria-label="评论内容"><button class="btn small send">发送</button></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stage" data-title="凌晨三点的舞台 舞台 现场">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80" alt="天美mv果冻《凌晨三点的舞台》演唱会现场灯光影像" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="meta-row"><span class="tag">舞台</span><span>2026 · 02</span></div>
+            <h3>《凌晨三点的舞台》</h3>
+            <p>一场小型 Live 的完整记录。天美mv果冻把舞台灯当作叙事语言，用冷暖对比和手持镜头还原现场的热度与呼吸感。</p>
+            <div class="act-row">
+              <button class="icon-btn like" aria-pressed="false">👍 <span class="cnt">247</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn cmt">💬 评论</button>
+            </div>
+            <div class="comment-panel">
+              <p>你在现场听到哪一句最打动你？</p>
+              <div class="row"><input type="text" placeholder="写下你的感受…" aria-label="评论内容"><button class="btn small send">发送</button></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="四十六小时 纪实 幕后">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=80" alt="天美mv果冻《四十六小时》幕后纪实录音工作画面" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="meta-row"><span class="tag warm">纪实</span><span>2026 · 01</span></div>
+            <h3>《四十六小时》</h3>
+            <p>从编曲讨论到最终调色，天美mv果冻用两天时间记录一支 MV 的诞生。真实的疲惫、争论与惊喜，构成了影像之外的另一层叙事。</p>
+            <div class="act-row">
+              <button class="icon-btn like" aria-pressed="false">👍 <span class="cnt">190</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn cmt">💬 评论</button>
+            </div>
+            <div class="comment-panel">
+              <p>幕后故事里你最想了解哪一环？</p>
+              <div class="row"><input type="text" placeholder="写下你的感受…" aria-label="评论内容"><button class="btn small send">发送</button></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="narrative" data-title="玻璃回廊 叙事 城市">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="天美mv果冻《玻璃回廊》城市夜景叙事影像" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="meta-row"><span class="tag">叙事</span><span>2025 · 12</span></div>
+            <h3>《玻璃回廊》</h3>
+            <p>夜晚的城市像一条透明的回廊。天美mv果冻以雨幕、霓虹与玻璃反射为画面骨架，让都市情歌有了具体的温度。</p>
+            <div class="act-row">
+              <button class="icon-btn like" aria-pressed="false">👍 <span class="cnt">403</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn cmt">💬 评论</button>
+            </div>
+            <div class="comment-panel">
+              <p>这座城市的哪一幕让你想起某个人？</p>
+              <div class="row"><input type="text" placeholder="写下你的感受…" aria-label="评论内容"><button class="btn small send">发送</button></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="abstract" data-title="软光 抽象 氛围">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="天美mv果冻《软光》抽象氛围影像中的柔和光晕" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="meta-row"><span class="tag warm">抽象</span><span>2025 · 11</span></div>
+            <h3>《软光》</h3>
+            <p>没有具体人物，只有光在空气里缓慢扩散。天美mv果冻以极简构图与柔焦质感，为环境音乐提供了一种安静的观看方式。</p>
+            <div class="act-row">
+              <button class="icon-btn like" aria-pressed="false">👍 <span class="cnt">286</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn cmt">💬 评论</button>
+            </div>
+            <div class="comment-panel">
+              <p>适合在什么时候观看这支影像？</p>
+              <div class="row"><input type="text" placeholder="写下你的感受…" aria-label="评论内容"><button class="btn small send">发送</button></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的作品，换个关键词试试看。</p>
+    </div>
+  </section>
+
+  <!-- Concept -->
+  <section id="concept" aria-labelledby="conceptTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Brand Idea</span>
+        <h2 id="conceptTitle">为什么叫「果冻」：品牌理念</h2>
+        <p>天美mv果冻的名字里藏着一个视觉命题——好的音乐视觉应当像果冻一样，有形状、有弹性、能透光，也能被轻轻晃动。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico">透</div>
+          <h3>通透的叙事</h3>
+          <p>拒绝过度堆砌的视觉符号。天美mv果冻更愿意用克制的镜头、自然的色彩，让音乐本身成为画面的主角。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">弹</div>
+          <h3>有弹性的节奏</h3>
+          <p>剪辑点跟随鼓点，也跟随呼吸。天美mv果冻在快与慢之间寻找弹性，让画面与旋律形成互相回应的关系。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">光</div>
+          <h3>会发光的质感</h3>
+          <p>光线是天美mv果冻最常用的语言。从窗边的散射光到舞台的硬光，光的角度决定了情绪的温度。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">合</div>
+          <h3>与音乐人共创</h3>
+          <p>每个项目都从一次长谈开始。天美mv果冻相信，只有理解创作者的真实处境，影像才不会变成装饰。</p>
+        </div>
+      </div>
+
+      <div class="quote-band" style="margin-top:clamp(30px,5vw,52px)">
+        <blockquote>「我们不想把音乐做成一支广告，而是想把它做成一段可以被反复观看的记忆。果冻会晃动，但不会散开——影像也一样。」
+          <cite>—— 天美mv果冻视觉团队</cite>
+        </blockquote>
+        <a href="#works" class="btn ghost" style="border-color:rgba(255,255,255,.6);color:#fff">看作品</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft" class="bg-alt" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Craft</span>
+        <h2 id="craftTitle">天美mv果冻的影像工作流</h2>
+        <p>一支三分钟的 MV，背后往往是数十人、数周的协作。天美mv果冻把流程拆成四个阶段，每个阶段都有明确的判断标准。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-img">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1000&q=80" alt="天美mv果冻影像团队在调色台前讨论画面质感" loading="lazy" width="1000" height="800">
+        </div>
+        <ul class="timeline">
+          <li><strong>01 · 听懂音乐</strong><span>与音乐人一起听母带，标记情绪转折点，确定影像的叙事重心是人物、空间还是色彩。</span></li>
+          <li><strong>02 · 视觉提案</strong><span>输出情绪板与分镜草图，用参考影像统一团队对「通透感」的理解，避免后期反复。</span></li>
+          <li><strong>03 · 现场执行</strong><span>天美mv果冻偏好自然光与实景拍摄，减少绿幕依赖，让演员与空间产生真实反应。</span></li>
+          <li><strong>04 · 调色与混音</strong><span>调色与混音同步推进，确保画面亮度变化与音乐动态起伏在同一节奏上。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Creators</span>
+        <h2 id="storiesTitle">与天美mv果冻同行的创作者</h2>
+        <p>影像从来不是单向输出。天美mv果冻与音乐人、摄影师、灯光师长期合作，下面是一些来自合作者的观察。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521337581100-8ca9a73a5f79?auto=format&fit=crop&w=800&q=80" alt="独立音乐人林岸在录音室试唱，天美mv果冻合作创作者" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="meta-row"><span class="tag">音乐人</span><span>林岸</span></div>
+            <h3>把慢歌交给会等待的镜头</h3>
+            <p>「他们愿意为一个镜头等四十分钟的云。天美mv果冻让我第一次觉得，慢不是缺点，而是可以被看见的品质。」</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=80" alt="摄影师周野在片场调整机位，天美mv果冻合作摄影师" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="meta-row"><span class="tag warm">摄影</span><span>周野</span></div>
+            <h3>光要参与叙事</h3>
+            <p>「在天美mv果冻的项目里，灯光不是补光工具，而是角色。我们会为一句歌词改变整个空间的明暗关系。」</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="调色师苏禾在后期工作室处理天美mv果冻影像色调" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="meta-row"><span class="tag">后期</span><span>苏禾</span></div>
+            <h3>让颜色保持呼吸</h3>
+            <p>「果冻感的调色不是加饱和，而是控制高光的柔度。天美mv果冻的片子看上去很轻，其实每一步都很克制。」</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于天美mv果冻的常见问题</h2>
+        <p>以下是合作方与观众最常问到的问题，涵盖合作方式、影像风格与内容更新。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美mv果冻主要接受哪类合作？<span class="ind">+</span></button>
+          <div class="faq-a"><p>天美mv果冻主要承接独立音乐人的单曲视觉、专辑概念影像、现场演出记录以及品牌音乐短片。我们更倾向于有明确情绪表达的项目，而非纯粹的产品展示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一支 MV 的合作周期一般是多久？<span class="ind">+</span></button>
+          <div class="faq-a"><p>从天美mv果冻的常规经验来看，从前期沟通到成片交付大约需要四到六周。如果涉及复杂置景或跨城拍摄，周期会相应延长，我们会在提案阶段给出排期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">「果冻质感」具体指什么风格？<span class="ind">+</span></button>
+          <div class="faq-a"><p>它指的是天美mv果冻在调色与灯光上追求的一种通透、柔润、带一点折射感的画面气质。高光不过曝，暗部保留细节，色彩之间有轻微的互相渗透，像光穿过果冻。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品会持续更新吗？<span class="ind">+</span></button>
+          <div class="faq-a"><p>会。天美mv果冻每月会发布一到两支新作，并在项目上线后补充幕后花絮与创作者访谈，方便观众理解影像背后的判断。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="ctaTitle">把你的音乐，交给会发光的影像</h2>
+        <p>无论你正在准备第一支单曲视觉，还是想为一场演出留下记录，天美mv果冻都愿意先听你说说这段音乐的故事。</p>
+        <div class="cta-actions">
+          <button class="btn" id="submitBtn">提交合作意向</button>
+          <button class="btn ghost" id="copyBtn">复制联系方式</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo"><span class="dot"></span>天美mv果冻</div>
+        <p>天美mv果冻专注音乐视觉与创意影像，用通透的镜头语言回应每一段旋律。作品涵盖叙事、抽象、舞台与纪实方向。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#works">精选作品</a><br>
+        <a href="#concept">品牌理念</a><br>
+        <a href="#craft">影像工作流</a>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <a href="#stories">创作者访谈</a><br>
+        <a href="#faq">常见问题</a><br>
+        <a href="#works">幕后纪实</a>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <a href="#contact">合作咨询</a><br>
+        <a href="#contact">投稿入口</a><br>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天美mv果冻 · 保留所有权利</span>
+      <span>音乐视觉 · 创意影像 · 果冻质感调色</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"天美mv果冻",
+  "alternateName":"天美mv果冻音乐视觉",
+  "description":"天美mv果冻是聚焦音乐视觉与创意影像的品牌平台，提供作品欣赏、幕后解析与创作者访谈。",
+  "url":"https://example.com/tianmei-mv-guodong",
+  "foundingDate":"2026",
+  "knowsAbout":["音乐视觉","创意影像","MV制作","果冻质感调色"]
+}
+</script>
+
+<script>
+(function(){
+  // Mobile nav
+  var toggle=document.getElementById('navToggle');
+  var menu=document.getElementById('mobileMenu');
+  toggle.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰';
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // Filter + search
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#workGrid .card');
+  var searchInput=document.getElementById('workSearch');
+  var emptyHint=document.getElementById('emptyHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=(card.getAttribute('data-title')+' '+card.innerText).toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okText=(!q||text.indexOf(q)>-1);
+      var show=okCat&&okText;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+
+  // Like / save / comment
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var cnt=btn.querySelector('.cnt');
+      var n=parseInt(cnt.textContent,10);
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      cnt.textContent=liked?(n+1):(n-1);
+      showToast(liked?'已点赞，感谢喜欢':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('.icon-btn.cmt').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var panel=btn.closest('.card-body').querySelector('.comment-panel');
+      panel.classList.toggle('open');
+      showToast(panel.classList.contains('open')?'评论区已展开':'评论区已收起');
+    });
+  });
+  document.querySelectorAll('.comment-panel .send').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var input=btn.parentElement.querySelector('input');
+      if(!input.value.trim()){showToast('请先写下你的感受');return;}
+      input.value='';
+      showToast('评论已提交，感谢分享');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // Copy
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var text='天美mv果冻 · 合作联系：hello@tianmei-guodong.example';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast('联系方式已复制');},function(){showToast('复制失败，请手动选择');});
+    }else{
+      showToast('已复制联系方式');
+    }
+  });
+
+  // Submit modal-ish feedback
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    showToast('合作意向已记录，我们会尽快联系你');
+  });
+
+  // Back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
